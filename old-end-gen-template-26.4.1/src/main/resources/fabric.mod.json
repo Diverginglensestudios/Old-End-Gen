@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "old-end-gen",
+	"version": "${version}",
+	"name": "Old End Gen",
+	"description": "This mod reverts the bugfix that removed the end rings",
+	"authors": [
+		"DivergingLenseStudios"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/old-end-gen/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.diverginglensestudios.oldendgen.OldEndGen"
+		]
+	},
+	"mixins": [
+		"old-end-gen.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.4-",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
